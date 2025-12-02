@@ -1,0 +1,32 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+input, textarea {
+  width: 300px;
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 16px;
+  background-color: rgb(24, 26, 142);
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+ul{
+  list-style: none;
+  padding-left: 0;
+}
+
+li {
+  background: lightcyan;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 6px;
+}
